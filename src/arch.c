@@ -226,7 +226,7 @@ __private int rpmvercmp(const char *a, const char *b){
 			while( *ptr1 && isdigit((int)*ptr1) ) ptr1++;
 			while( *ptr2 && isdigit((int)*ptr2) ) ptr2++;
 			isnum = 1;
-		} 
+		}
 		else{
 			while (*ptr1 && isalpha((int)*ptr1)) ptr1++;
 			while (*ptr2 && isalpha((int)*ptr2)) ptr2++;
@@ -449,7 +449,7 @@ __private void mirror_update(mirror_s* mirror, const unsigned tos){
 		if( !(mirror->repo[ir].db = generate_db(tarbuf)) ){
 			switch( errno ){
 				case ENOENT : mirror->error = ERROR_TAR_NOBLOCK; break;
-				case EBADF  : mirror->error = ERROR_TAR_BLOCKEND; break;  
+				case EBADF  : mirror->error = ERROR_TAR_BLOCKEND; break;
 				case EBADE  : mirror->error = ERROR_TAR_CHECKSUM; break;
 				case ENOEXEC: mirror->error = ERROR_TAR_MAGIC; break;
 				case EINVAL : mirror->error = ERROR_TAR_KV_ASSIGN; break;
@@ -618,7 +618,7 @@ __private int ping_cmp(long a, long b){
 		return 1;
 	}
 	if( b < 0 ) return -1;
-	return a - b; 
+	return a - b;
 }
 
 __private int status_cmp(mirrorStatus_e a, mirrorStatus_e b){
@@ -753,10 +753,10 @@ __private double mirror_weight(mirror_s* mirror, const double avgSpeed, const do
 	const double dismor = mirror->morerecent ? exp(-lammor * mirror->morerecent) : 1.0;
 	
 	const double total = wspeed * disout * dismor;	
-	dbg_info("[%2.2f|%2.2f]speed:%5.2f [%2u|%4.1f]outofdate:%5.2f [%2u|%4.1f]morerecent:%5.2f total: %5.2f", 
-			mirror->speed, avgSpeed, wspeed, 
-			mirror->outofdate, mirror->outofdate * 100.0 / mirror->total, disout, 
-			mirror->morerecent, mirror->morerecent * 100.0 / mirror->total, dismor, 
+	dbg_info("[%2.2f|%2.2f]speed:%5.2f [%2u|%4.1f]outofdate:%5.2f [%2u|%4.1f]morerecent:%5.2f total: %5.2f",
+			mirror->speed, avgSpeed, wspeed,
+			mirror->outofdate, mirror->outofdate * 100.0 / mirror->total, disout,
+			mirror->morerecent, mirror->morerecent * 100.0 / mirror->total, dismor,
 			total
 	);
 	return total;
@@ -775,5 +775,3 @@ void mirrors_stability(mirror_s* mirrors){
 		mirrors[i].estimated = EXTIMATED_DAY_MIN + (EXTIMATED_DAY_MAX - EXTIMATED_DAY_MIN) * mirrors[i].stability + 0.5;
 	}
 }
-
-

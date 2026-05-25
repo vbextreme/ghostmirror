@@ -218,7 +218,7 @@ void progress_status_refresh(const char* status, unsigned color, const char* msg
 				"%5.1f%% " FORMAT_FG FORMAT_BG "%s" FORMAT_RESET " %s "
 				FORMAT_CURSOR_LOAD
 				"[ " FORMAT_FG "%s" FORMAT_RESET " ] %s\n"
-				,TERM_H, 1, 
+				,TERM_H, 1,
 				(double)value*100.0/(double)count,  COLOR_BAR_FG, COLOR_BAR_BG, ADV[iadv], PROGRESS_DESC,
 				color, status, msg
 			);
@@ -257,25 +257,3 @@ void print_repeat(unsigned count, const char ch){
 	if( !count ) return;
 	while( count --> 0 ) fputc(ch, stdout);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

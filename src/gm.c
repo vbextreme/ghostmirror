@@ -24,7 +24,7 @@
 #define DEFAULT_ARCH    "x86_64"
 
 //TODO
-//  create generic term table 
+//  create generic term table
 //	creating lock for protect
 //  try --estimated-history
 //
@@ -42,13 +42,13 @@
 //
 //	         [extra]
 //	         Include = /home/vbextreme/.config/ghostmirror/mirrorlist
-//	         
+//	
 //    step1: ghostmirror -PoclLS Italy,Germany,France ~/.config/ghostmirror/mirrorlist 30 state,outofdate,morerecent,ping
 //    step2: ghostmirror -PoDumlsS  ~/.config/ghostmirror/mirrorlist ~/.config/ghostmirror/mirrorlist light state,outofdate,morerecent,estimated,speed
 //    step3: forget about the mirrors.
 //
 
-__private unsigned COLORS[][6] = { 
+__private unsigned COLORS[][6] = {
 	{   1, 196, 226, 190,  48,  46 }, // red to green
 	{  46,  48, 190, 226, 196,   1 }, // green to red
 	{   1, 196, 226, 190,  48,  46 }, // red to green
@@ -63,7 +63,7 @@ __private double CMAP[][6] = {
 	{  0.3,  0.6,  1.0,   1.2,   1.5,   2.0 },
 	{ 93.0, 93.5, 94.0,  94.5,  95.0, 100.0 },
 	{  0.5,  1.0,  2.0,   3.0,   4.0,   5.0 },
-	{  1.0,  2.0,  3.0,   4.0,   5.0,   6.0 }, 
+	{  1.0,  2.0,  3.0,   4.0,   5.0,   6.0 },
 	{  1.0,  1.5,  2.0,   3.0,   6.5,  10.0 },
 	{  2.0,  3.0,  3.0,   4.0,   9.0,  10.0 },
 	{ 50.0,100.0,150.0, 200.0, 250.0, 500.0 }
@@ -73,7 +73,7 @@ __private unsigned CSTATUS[] = { 230, 118, 1 };
 __private unsigned CBG = 238;
 
 option_s OPT[] = {
-	{'a', "--arch"           , "select arch, default 'x86_64'"                                      , OPT_STR  , 0, 0}, 
+	{'a', "--arch"           , "select arch, default 'x86_64'"                                      , OPT_STR  , 0, 0},
 	{'m', "--mirrorfile"     , "use mirror file instead of downloading mirrorlist"                  , OPT_STR  , 0, 0},
 	{'c', "--country"        , "select country from mirrorlist"                                     , OPT_ARRAY | OPT_STR  , 0, 0},
 	{'C', "--country-list"   , "show all possibile country"                                         , OPT_NOARG, 0, 0},
@@ -525,21 +525,3 @@ int main(int argc, char** argv){
 	m_free(local.repo[1].db);
 	return 0;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

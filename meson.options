@@ -8,4 +8,3 @@ option('optimize', type: 'string', value: 'none', description: 'optimization: no
 option('openmp', type: 'boolean', value: true, description: 'enable openmp')
 option('gprof', type: 'boolean', value: false, description: 'enable gprof')
 option('autovectorization', type: 'boolean', value: false, description: 'enable vectorization')
-

@@ -12,8 +12,8 @@ typedef struct fzs{
 
 typedef size_t(*fzs_f)(const char *a, const size_t lena, const char *b, const size_t lenb);
 
-/** calcolate levenshtein 
- * @param a 
+/** calcolate levenshtein
+ * @param a
  * @param lena if 0 calcolate strlen a
  * @param b
  * @param lenb if 0 calcolate strlen b
@@ -26,7 +26,7 @@ size_t fzs_case_damerau_levenshtein(const char *s, size_t lena, const char* t, s
 size_t fzs_case_weigth_levenshtein(const char *a, size_t lena, const char* b, size_t lenb);
 
 /** find a element with minimal distance
- * @param v char** 
+ * @param v char**
  * @param count numbers od char*
  * @param str string to search
  * @param lens len of string, if 0 auto strlen

@@ -208,7 +208,7 @@ int chr_escape_decode(const char* str, const char** end){
 		case 'f': if( end ) *end = str+1; return '\f';
 		case 'a': if( end ) *end = str+1; return '\a';
 		case 'e': if( end ) *end = str+1; return 27;
-				  
+				
 		case 'x':
 			++str;
 			if( *str == '{' ){ q = 1; ++str; }
@@ -255,16 +255,3 @@ ONERR:
 	m_free(out);
 	return NULL;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-

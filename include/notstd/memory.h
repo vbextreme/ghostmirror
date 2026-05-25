@@ -79,7 +79,7 @@ void mem_begin(void);
 void m_free(void* addr);
 
 //allocate memory: sof sizeof, count numbers of object, dtor cleanup function, specifcs options with flags
-__mallocf(m_free) 
+__mallocf(m_free)
 __returnonull
 __return_used
 void* m_alloc(unsigned sof, size_t count, mcleanup_f dtor, unsigned flags);

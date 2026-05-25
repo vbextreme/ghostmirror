@@ -50,7 +50,7 @@ int mutex_unlock(glock_s* mtx);
 /* lock mutex */
 int mutex_lock(glock_s* mtx);
 
-/* try to lock mutex 
+/* try to lock mutex
  * @param mtx mutex
  * @return 0 if lock mutex, -1 if other thread have locked the mutex
  */
@@ -173,7 +173,7 @@ thr_e thr_check(thr_t* thr);
  */
 void thr_waitv(thr_t** thr, unsigned count);
 
-/* wait any of vector thr 
+/* wait any of vector thr
  * @param vthr a vector of thr
  * @param out return value of thread
  * @return thread exited

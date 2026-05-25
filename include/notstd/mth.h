@@ -103,7 +103,7 @@ double mth_sun_position(double j);
  */
 double mth_moon_position(double j, double ls);
 
-/** get moon phase by date 
+/** get moon phase by date
  * @param year
  * @param month
  * @param day
