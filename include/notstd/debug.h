@@ -121,7 +121,7 @@
 #if DBG_ENABLE > DBG_LVL_FAIL
 /*- print error message */
 	#define dbg_error(FORMAT, arg...) dbg(DBG_ERROR, DBG_COLOR_ERROR, FORMAT, ## arg)
-	#define dbg_errno(FORMAT, arg...) dbg_error(FORMAT "(%d):%s", ##arg, errno, err_str()) 
+	#define dbg_errno(FORMAT, arg...) dbg_error(FORMAT "(%d):%s", ##arg, errno, err_str())
 #else
 	#define dbg_error(FORMAT, arg...)
 	#define dbg_errno(FORMAT, arg...)
@@ -145,11 +145,11 @@
 /*- assert @>0 'expression' */
 	#define iassert(C) do{ if ( !(C) ){fprintf(stderr,"assertion fail %s[%u]: %s(%s)\n", __FILE__, __LINE__, __FUNCTION__, #C); fflush(stderr); exit(0);}}while(0)
 #else
-	#define iassert(C) 
+	#define iassert(C)
 #endif
 
-/*- static assert 
- * @>0 'expression' 
+/*- static assert
+ * @>0 'expression'
  * @>1 'message'
  */
 #define iassert_static(EX, MSG) _Static_assert(EX, MSG)

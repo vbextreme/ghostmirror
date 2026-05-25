@@ -331,20 +331,3 @@ void tar_close(tar_s* tar){
 int tar_errno(tar_s* tar){
 	return tar->err;
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

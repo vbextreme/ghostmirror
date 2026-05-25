@@ -79,10 +79,10 @@
 	#define __parallef
 	#define __paralleft(V)	__unused __typeof(V) __POOR_CLANG__ = V;
 	#define __parallefc(Z)
-	#define __parallefo    
+	#define __parallefo
 	#define parallel_num() 1
 	#define parallel_max() 4
-	#define __ordered()    
+	#define __ordered()
 #endif
 
 #ifdef __cplusplus

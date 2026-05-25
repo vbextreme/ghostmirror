@@ -92,5 +92,3 @@ int memswap(void* restrict a, size_t sizeA, void* restrict b, size_t sizeB){
 
 	return 0;
 }
-
-

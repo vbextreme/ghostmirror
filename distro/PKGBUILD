@@ -29,4 +29,3 @@ package() {
     cd "${prj}-${pkgver}/build"
     DESTDIR="$pkgdir" ninja install
 }
-

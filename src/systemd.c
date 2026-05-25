@@ -244,7 +244,7 @@ __private void sd_daemon_reload_restart_timer(const char *name) {
 			&err,
 			NULL,
 			"ss",
-			unit, 
+			unit,
 			"replace"
 		);
 		sdbus_check("restart timer", ret, &err);
@@ -274,7 +274,7 @@ __private void sdbus_unmask_timer(const char *name) {
 		"UnmaskUnitFiles",
 		&err,
 		NULL,
-		"asb", 
+		"asb",
 		1,
 		unit,
 		0
@@ -301,7 +301,7 @@ __private void sd_enable_timer(const char *name, int enable) {
 			"EnableUnitFiles",
 			&err,
 			NULL,
-			"asbb", 
+			"asbb",
 			1,
 			unit,
 			0,									 // (0=permanent, 1=runtime)
@@ -316,7 +316,7 @@ __private void sd_enable_timer(const char *name, int enable) {
 			"DisableUnitFiles",
 			&err,
 			NULL,
-			"asb", 
+			"asb",
 			1,
 			unit,
 			1
@@ -480,4 +480,3 @@ long systemd_restart_count(void){
 	if( !end || *end || errno ) return -1;
 	return ret;
 }
-

@@ -137,21 +137,3 @@ const char* mirrorlist_find_country_byurl(const char* mirrorlist, const char* ur
 	if( !(p=strstr(mirrorlist, url)) ) return NULL;
 	return tocountry(p, mirrorlist);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

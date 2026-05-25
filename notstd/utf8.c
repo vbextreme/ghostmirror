@@ -11,7 +11,7 @@ size_t utf8_bytes_count(const utf8_t* u){
 }
 
 /* low mem version
- 
+
 #define UTF8_CODEPOINT_NB(U) (((0xE5000000 >> (((utf8_t)(U)>>4)<<1)) & 0x03)+1)
 
 __const unsigned utf8_codepoint_nb(utf8_t u){
@@ -50,7 +50,7 @@ size_t utf8_codepoint_count(const utf8_t* u){
 }
 
 const utf8_t* utf8_grapheme_next(const utf8_t* u){
-	//GB1 GB2 
+	//GB1 GB2
 	//interrompi se non c'è testo
 	//sot % any
 	//any % eot
@@ -226,7 +226,7 @@ const utf8_t* utf8_grapheme_prev(const utf8_t* u, const utf8_t* start){
 		//dbg_info("nostd, move to prev:0x%X", c);
 	}
 	if( u == start ) return u;
-	//GB1 GB2 
+	//GB1 GB2
 	//interrompi se non c'è testo
 	//sot % any
 	//any % eot
@@ -255,7 +255,7 @@ const utf8_t* utf8_grapheme_prev(const utf8_t* u, const utf8_t* start){
 			c = utf8_to_ucs4(u);
 			p = gb_property(c);
 		}
-		//dbg_info("gb3/4/5"); 
+		//dbg_info("gb3/4/5");
 		return ugp_ctrl(utf8_codepoint_next(u), start);
 	}
 
@@ -386,7 +386,7 @@ int utf8_validate(const utf8_t* u){
         }
 
 		// non-overlong 2-byte
-        if( 
+        if(
 			(0xC2 <= u[0] && u[0] <= 0xDF) &&
             (0x80 <= u[1] && u[1] <= 0xBF)
         ){
@@ -394,7 +394,7 @@ int utf8_validate(const utf8_t* u){
             continue;
         }
 
-	    if( 
+	    if(
 			( // excluding overlongs
 				u[0] == 0xE0 &&
 				(0xA0 <= u[1] && u[1] <= 0xBF) &&
@@ -415,7 +415,7 @@ int utf8_validate(const utf8_t* u){
             continue;
         }
 
-        if( 
+        if(
 			(// planes 1-3
                 u[0] == 0xF0 &&
                 (0x90 <= u[1] && u[1] <= 0xBF) &&
@@ -565,12 +565,10 @@ utf8_t* utf8_dup(const utf8_t* src, unsigned len){
 }
 
 const utf8_t* utf8_anyof(const utf8_t* str, const utf8_t* any){
-	size_t ret = strcspn((const char*)str, (const char*)any); 
+	size_t ret = strcspn((const char*)str, (const char*)any);
 	return str+ret;
 }
 
 const utf8_t* utf8_chr(const utf8_t* str, utf8_t ch){
 	return U8(str_chr((const char*)str, ch));
 }
-
-

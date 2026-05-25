@@ -126,4 +126,3 @@ example for exexute investigation only in specific mirrorlist
 == See also ==
 
 * [https://github.com/vbextreme/ghostmirror GitHub page]
-

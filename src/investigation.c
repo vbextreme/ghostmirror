@@ -66,7 +66,7 @@ __private void investigate_mirror(mirror_s* mirror, __unused mirror_s* local, un
 		unsigned errconnection = www_connection_error(mirror->wwwerror);
 		unsigned errhttp       = www_http_error(mirror->wwwerror);
 		if( errconnection ){
-			printf("  connection error %u: %s\n", errconnection, www_str_error(mirror->wwwerror)); 
+			printf("  connection error %u: %s\n", errconnection, www_str_error(mirror->wwwerror));
 			if( mirror->isproxy ){
 				__free char* rh = www_host_get(mirror->proxy);
 				if( rh ){
@@ -83,7 +83,7 @@ __private void investigate_mirror(mirror_s* mirror, __unused mirror_s* local, un
 			}
 		}
 		if( errhttp ){
-			printf("  http error %u: %s\n", errhttp, www_str_error(mirror->wwwerror)); 
+			printf("  http error %u: %s\n", errhttp, www_str_error(mirror->wwwerror));
 		}
 		if( mirror->ping < 0 ){
 			__free char* rh = www_host_get(mirror->url);

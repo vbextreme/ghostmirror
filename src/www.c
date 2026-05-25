@@ -92,7 +92,7 @@ __private size_t www_curl_buffer_recv_decompress(void* ptr, size_t size, size_t 
 		default:
 		case -1:
 			wwwgzstate = errno;
-			dbg_error("decompression fail: %m"); 
+			dbg_error("decompression fail: %m");
 		return 0;
 		case  0:
 			//dbg_info("partial download %lu", sizein);
@@ -235,4 +235,3 @@ char* www_host_get(const char* url){
 	if( endhost - starthost < 3 ) return NULL;
 	return str_dup(starthost, endhost - starthost);
 }
-

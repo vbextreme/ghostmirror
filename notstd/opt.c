@@ -346,5 +346,3 @@ void argv_default_fnum(option_s* opt, unsigned id, double f){
 	size_t i = m_ipush(&opt[id].value);
 	opt[id].value[i].f = f;
 }
-
-

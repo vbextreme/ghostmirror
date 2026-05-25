@@ -230,4 +230,3 @@ custom_target('happycrash',
   install_dir: get_option('bindir'),
   command: [ hc, '--version', version['str'], '-s', '-e' , '@INPUT@', '-o', '@OUTPUT@' ]
 )
-

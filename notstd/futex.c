@@ -24,7 +24,7 @@ int futex_waitv_to(futexWaitv_s *waiters, unsigned int nr_futexes, unsigned int 
 
 int futex_waitv_ms(futexWaitv_s *waiters, unsigned int nr_futexes, unsigned int flags, long ms){
 	if( ms < 0 ) return futex_waitv(waiters, nr_futexes, flags);
-	struct timespec ts; 
+	struct timespec ts;
 	clock_gettime(CLOCK_REALTIME, &ts);
 	ts.tv_sec += (time_t) ms / 1000L;
 	ts.tv_nsec = (long) ((ms - (ts.tv_sec * 1000L)) * 1000000L);
@@ -33,11 +33,9 @@ int futex_waitv_ms(futexWaitv_s *waiters, unsigned int nr_futexes, unsigned int 
 
 int futex_waitv_us(futexWaitv_s *waiters, unsigned int nr_futexes, unsigned int flags, long us){
 	if( us < 0 ) return futex_waitv(waiters, nr_futexes, flags);
-	struct timespec ts; 
+	struct timespec ts;
 	clock_gettime(CLOCK_REALTIME, &ts);
 	ts.tv_sec += (time_t) us / 1000000L;
 	ts.tv_nsec = (long) ((us - (ts.tv_sec * 1000000L)) * 1000L);
 	return futex_waitv_to(waiters, nr_futexes, flags, &ts, CLOCK_REALTIME);
 }
-
-

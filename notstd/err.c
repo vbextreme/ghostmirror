@@ -66,4 +66,3 @@ void err_showline(const char* begin, const char* err, unsigned nch){
 	if( nch > 1 ) fputc('^', stderr);
 	fputs(__cr__, stderr);
 }
-

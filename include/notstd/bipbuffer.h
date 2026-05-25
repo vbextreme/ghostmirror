@@ -14,4 +14,4 @@ unsigned bipbuffer_fill_commit(bipbuffer_t* bb, unsigned count);
 void* bipbuffer_read(bipbuffer_t* bb, __out unsigned* count);
 unsigned bipbuffer_read_commit(bipbuffer_t* bb, unsigned count);
 
-#endif 
+#endif
